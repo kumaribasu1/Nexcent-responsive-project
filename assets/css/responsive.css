@@ -1,0 +1,95 @@
+@media (max-width: 768px) {
+    .container {
+    max-width: 100%;
+  
+}
+#nav{
+    padding: 15px 30px;
+}
+.menu{
+    display: none;
+
+}
+.authentication{
+    display: none;
+}
+.mobile-menu{
+	display: block;
+}
+
+.contains{
+    width: 100%;
+}
+#banner .image{
+    width: 100%;
+}
+#banner{
+     padding: 20px 5px;
+}
+#banner h2{
+    font-size: 38px;
+}
+.picture {
+    gap: 30px; 
+  }
+  /* clients */
+  
+  .clients h2 {
+    font-size: 22px; 
+  }
+  .clients p {
+    font-size: 12px;
+  }
+
+  #card {
+        padding: 5px 10px; 
+    }
+#card .card-1,
+#card .card-2,
+#card .card-3 {
+    width: 100%;          
+    margin: 10px 0;      
+    box-sizing: border-box;
+    } 
+
+.contact {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+.contact h2 {
+    font-size: 24px;
+    text-align: center;  
+  }
+  .contact-image {
+    order: -1; 
+  }
+.contact a {
+    margin: 0 auto;
+  }
+  /* local */
+
+  #local {
+    padding: 20px 10px;
+  }
+
+  #local .text-3 h4 {
+    font-size: 24px;
+  }
+
+  #local .number .image {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  #local .number img {
+    width: 24px;
+    height: 24px;
+  }
+
+  #local .number p {
+    font-size: 14px;
+  }
+
+
+}
